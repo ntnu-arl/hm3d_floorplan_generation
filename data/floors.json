@@ -1,0 +1,805 @@
+{
+  "train/00006-HkseAnWCgqk/hm-eqa_regions_0": {
+    "fallback_labels": {
+      "3": "dining room"
+    },
+    "heights": [
+      -0.007398039
+    ]
+  },
+  "train/00006-HkseAnWCgqk/hm-eqa_regions_1": {
+    "fallback_labels": {
+      "6": "hallway",
+      "9": "unknown"
+    },
+    "heights": [
+      2.992602
+    ]
+  },
+  "train/00023-zepmXAdrpjR/hm-eqa_regions_1": {
+    "fallback_labels": {},
+    "heights": [
+      0.12750515
+    ]
+  },
+  "train/00025-ixTj1aTMup2/hm-eqa_regions_0": {
+    "fallback_labels": {},
+    "heights": [
+      -2.792084
+    ]
+  },
+  "train/00025-ixTj1aTMup2/hm-eqa_regions_1": {
+    "fallback_labels": {
+      "9": "hallway"
+    },
+    "heights": [
+      0.007915974
+    ]
+  },
+  "train/00031-Wo6kuutE9i7/hm-eqa_regions_0": {
+    "fallback_labels": {
+      "4": "hallway",
+      "8": "living room"
+    },
+    "heights": [
+      0.17635944
+    ]
+  },
+  "train/00033-oPj9qMxrDEa/hm-eqa_regions_0": {
+    "fallback_labels": {
+      "0": "closet",
+      "3": "hallway",
+      "6": "bedroom"
+    },
+    "heights": [
+      0.13368353
+    ]
+  },
+  "train/00035-3XYAD64HpDr/hm-eqa_regions_0": {
+    "fallback_labels": {
+      "2": "dining room",
+      "3": "outdoor patio"
+    },
+    "heights": [
+      -2.961581
+    ]
+  },
+  "train/00057-1UnKg1rAb8A/hm-eqa_regions_0": {
+    "fallback_labels": {},
+    "heights": [
+      -2.7990632
+    ]
+  },
+  "train/00057-1UnKg1rAb8A/hm-eqa_regions_1": {
+    "fallback_labels": {
+      "5": "living room"
+    },
+    "heights": [
+      0.05359117
+    ]
+  },
+  "train/00062-ACZZiU6BXLz/hm-eqa_regions_0": {
+    "fallback_labels": {
+      "13": "undefined"
+    },
+    "heights": [
+      0.08928397
+    ]
+  },
+  "train/00062-ACZZiU6BXLz/hm-eqa_regions_1": {
+    "fallback_labels": {
+      "3": "laundry room",
+      "8": "undefined"
+    },
+    "heights": [
+      2.889284
+    ]
+  },
+  "train/00081-5biL7VEkByM/hm-eqa_regions_0": {
+    "fallback_labels": {
+      "1": "living room",
+      "10": "storage room",
+      "9": "living room"
+    },
+    "heights": [
+      0.07283497
+    ]
+  },
+  "train/00109-GTV2Y73Sn5t/hm-eqa_regions_0": {
+    "fallback_labels": {
+      "5": "attic"
+    },
+    "heights": [
+      -2.7005503
+    ]
+  },
+  "train/00109-GTV2Y73Sn5t/hm-eqa_regions_1": {
+    "fallback_labels": {
+      "3": "storage room",
+      "5": "living room"
+    },
+    "heights": [
+      0.099449635
+    ]
+  },
+  "train/00135-HeSYRw7eMtG/hm-eqa_regions_1": {
+    "fallback_labels": {
+      "7": "hall"
+    },
+    "heights": [
+      0.030472249
+    ]
+  },
+  "train/00135-HeSYRw7eMtG/hm-eqa_regions_2": {
+    "fallback_labels": {
+      "5": "storage room",
+      "7": "hallway"
+    },
+    "heights": [
+      3.199007
+    ]
+  },
+  "train/00149-UuwwmrTsfBN/hm-eqa_regions_1": {
+    "fallback_labels": {
+      "11": "living room",
+      "13": "dining room"
+    },
+    "heights": [
+      0.05869651
+    ]
+  },
+  "train/00155-iLDo95ZbDJq/hm-eqa_regions_0": {
+    "fallback_labels": {
+      "10": "dressing room",
+      "3": "hallway",
+      "6": "hallway",
+      "9": "dining room"
+    },
+    "heights": [
+      0.11437657
+    ]
+  },
+  "train/00166-RaYrxWt5pR1/hm-eqa_regions_0": {
+    "fallback_labels": {
+      "0": "hallway"
+    },
+    "heights": [
+      0.05840218
+    ]
+  },
+  "train/00203-VoVGtfYrpuQ/hm-eqa_regions_0": {
+    "fallback_labels": {
+      "15": "entryway",
+      "16": "bathroom"
+    },
+    "heights": [
+      -1.8477359
+    ]
+  },
+  "train/00207-FRQ75PjD278/hm-eqa_regions_0": {
+    "fallback_labels": {},
+    "heights": [
+      0.08834503
+    ]
+  },
+  "train/00217-qz3829g1Lzf/hm-eqa_regions_0": {
+    "fallback_labels": {
+      "11": "living room",
+      "8": "living room"
+    },
+    "heights": [
+      0.033981383
+    ]
+  },
+  "train/00217-qz3829g1Lzf/hm-eqa_regions_1": {
+    "fallback_labels": {
+      "8": "living room"
+    },
+    "heights": [
+      2.8339813
+    ]
+  },
+  "train/00245-741Fdj7NLF9/hm-eqa_regions_0": {
+    "fallback_labels": {
+      "0": "storage room",
+      "3": "laundry room",
+      "5": "living room"
+    },
+    "heights": [
+      0.13381249
+    ]
+  },
+  "train/00256-92vYG1q49FY/hm-eqa_regions_0": {
+    "fallback_labels": {
+      "12": "living room"
+    },
+    "heights": [
+      -2.636651
+    ]
+  },
+  "train/00258-2Pc8W48bu21/hm-eqa_regions_0": {
+    "fallback_labels": {
+      "13": "living room",
+      "14": "storage room",
+      "16": "living room",
+      "20": "storage room"
+    },
+    "heights": [
+      0.16767362
+    ]
+  },
+  "train/00258-2Pc8W48bu21/hm-eqa_regions_1": {
+    "fallback_labels": {
+      "3": "hallway",
+      "8": "hallway"
+    },
+    "heights": [
+      3.3676736
+    ]
+  },
+  "train/00262-1xGrZPxG1Hz/hm-eqa_regions_0": {
+    "fallback_labels": {},
+    "heights": [
+      0.11077675
+    ]
+  },
+  "train/00262-1xGrZPxG1Hz/hm-eqa_regions_1": {
+    "fallback_labels": {
+      "4": "closet"
+    },
+    "heights": [
+      2.5107768
+    ]
+  },
+  "train/00299-bdp1XNEdvmW/hm-eqa_regions_0": {
+    "fallback_labels": {
+      "6": "laundry room"
+    },
+    "heights": [
+      0.03515412
+    ]
+  },
+  "train/00299-bdp1XNEdvmW/hm-eqa_regions_1": {
+    "fallback_labels": {
+      "6": "laundry room"
+    },
+    "heights": [
+      0.03515412
+    ]
+  },
+  "train/00304-X6Pct1msZv5/hm-eqa_regions_0": {
+    "fallback_labels": {
+      "8": "storage room"
+    },
+    "heights": [
+      0.14680052
+    ]
+  },
+  "train/00313-PE6kVEtrxtj/hm-eqa_regions_0": {
+    "fallback_labels": {},
+    "heights": [
+      0.09852779
+    ]
+  },
+  "train/00323-yHLr6bvWsVm/hm-eqa_regions_0": {
+    "fallback_labels": {
+      "1": "hallway",
+      "3": "living room"
+    },
+    "heights": [
+      0.0024145693
+    ]
+  },
+  "train/00324-DoSbsoo4EAg/hm-eqa_regions_0": {
+    "fallback_labels": {},
+    "heights": [
+      0.08375928
+    ]
+  },
+  "train/00326-u9rPN5cHWBg/hm-eqa_regions_0": {
+    "fallback_labels": {
+      "13": "entryway",
+      "9": "hallway"
+    },
+    "heights": [
+      0.16440988
+    ]
+  },
+  "train/00327-xgLmjqzoAzF/hm-eqa_regions_0": {
+    "fallback_labels": {
+      "16": "storage room",
+      "19": "laundry room",
+      "4": "general room",
+      "9": "utility room"
+    },
+    "heights": [
+      0.061364472
+    ]
+  },
+  "train/00330-WhNyDTnd9g5/hm-eqa_regions_0": {
+    "fallback_labels": {},
+    "heights": [
+      0.19343972
+    ]
+  },
+  "train/00330-WhNyDTnd9g5/hm-eqa_regions_2": {
+    "fallback_labels": {
+      "7": "hallway"
+    },
+    "heights": [
+      2.7934396
+    ]
+  },
+  "train/00366-fxbzYAGkrtm/hm-eqa_regions_0": {
+    "fallback_labels": {
+      "3": "hallway"
+    },
+    "heights": [
+      -3.1826224
+    ]
+  },
+  "train/00366-fxbzYAGkrtm/hm-eqa_regions_1": {
+    "fallback_labels": {
+      "9": "unknown"
+    },
+    "heights": [
+      0.017377853
+    ]
+  },
+  "train/00386-b3WpMbPFB6q/hm-eqa_regions_0": {
+    "fallback_labels": {
+      "12": "hallway",
+      "14": "dining room",
+      "16": "hallway"
+    },
+    "heights": [
+      -3.035172
+    ]
+  },
+  "train/00388-pcpn6mFqFCg/hm-eqa_regions_0": {
+    "fallback_labels": {},
+    "heights": [
+      -2.0457385
+    ]
+  },
+  "train/00397-ZNanfzgCdm3/hm-eqa_regions_0": {
+    "fallback_labels": {},
+    "heights": [
+      0.014647245
+    ]
+  },
+  "train/00404-QN2dRqwd84J/hm-eqa_regions_0": {
+    "fallback_labels": {
+      "2": "corridor"
+    },
+    "heights": [
+      0.19140404
+    ]
+  },
+  "train/00410-v7DzfFFEpsD/hm-eqa_regions_0": {
+    "fallback_labels": {
+      "12": "living room"
+    },
+    "heights": [
+      -3.0553355
+    ]
+  },
+  "train/00410-v7DzfFFEpsD/hm-eqa_regions_1": {
+    "fallback_labels": {
+      "12": "living room",
+      "2": "closet",
+      "5": "nursery",
+      "6": "closet"
+    },
+    "heights": [
+      0.10536885
+    ]
+  },
+  "train/00414-77mMEyxhs44/hm-eqa_regions_0": {
+    "fallback_labels": {
+      "10": "living room",
+      "3": "hallway"
+    },
+    "heights": [
+      0.16044098
+    ]
+  },
+  "train/00414-77mMEyxhs44/hm-eqa_regions_1": {
+    "fallback_labels": {
+      "3": "living room"
+    },
+    "heights": [
+      2.560441
+    ]
+  },
+  "train/00440-wPLokgvCnuk/hm-eqa_regions_1": {
+    "fallback_labels": {},
+    "heights": [
+      0.8802166
+    ]
+  },
+  "train/00444-sX9xad6ULKc/hm-eqa_regions_0": {
+    "fallback_labels": {
+      "2": "hallway",
+      "5": "laundry room",
+      "6": "hallway"
+    },
+    "heights": [
+      0.08200241
+    ]
+  },
+  "train/00466-xAHnY3QzFUN/hm-eqa_regions_0": {
+    "fallback_labels": {
+      "3": "storage room",
+      "5": "kitchen",
+      "7": "hallway"
+    },
+    "heights": [
+      0.05698298
+    ]
+  },
+  "train/00506-QVAA6zecMHu/hm-eqa_regions_0": {
+    "fallback_labels": {
+      "1": "dining room",
+      "7": "hallway"
+    },
+    "heights": [
+      0.038921595
+    ]
+  },
+  "train/00525-iKFn6fzyRqs/hm-eqa_regions_0": {
+    "fallback_labels": {
+      "11": "living room"
+    },
+    "heights": [
+      -3.0073385
+    ]
+  },
+  "train/00525-iKFn6fzyRqs/hm-eqa_regions_1": {
+    "fallback_labels": {},
+    "heights": [
+      0.19266152
+    ]
+  },
+  "train/00529-W9YAR9qcuvN/hm-eqa_regions_0": {
+    "fallback_labels": {
+      "9": "hallway"
+    },
+    "heights": [
+      -2.9520113
+    ]
+  },
+  "train/00534-DBBESbk4Y3k/hm-eqa_regions_1": {
+    "fallback_labels": {
+      "10": "hallway",
+      "7": "generic room",
+      "8": "hallway"
+    },
+    "heights": [
+      0.08998585
+    ]
+  },
+  "train/00534-DBBESbk4Y3k/hm-eqa_regions_2": {
+    "fallback_labels": {
+      "14": "storage room",
+      "16": "hallway"
+    },
+    "heights": [
+      2.8899858
+    ]
+  },
+  "train/00537-oahi4u45xMf/hm-eqa_regions_0": {
+    "fallback_labels": {
+      "2": "living room",
+      "5": "nursery"
+    },
+    "heights": [
+      0.1161139
+    ]
+  },
+  "train/00547-9h5JJxM6E5S/hm-eqa_regions_0": {
+    "fallback_labels": {
+      "1": "laundry room",
+      "3": "living room",
+      "6": "living room"
+    },
+    "heights": [
+      0.16103402
+    ]
+  },
+  "train/00557-fRZhp6vWGw7/hm-eqa_regions_1": {
+    "fallback_labels": {
+      "11": "generic room",
+      "13": "living room",
+      "2": "closet",
+      "4": "closet",
+      "6": "room",
+      "9": "room"
+    },
+    "heights": [
+      0.1083405
+    ]
+  },
+  "train/00567-KjZrPggnHm8/hm-eqa_regions_0": {
+    "fallback_labels": {
+      "12": "living room"
+    },
+    "heights": [
+      0.08355427
+    ]
+  },
+  "train/00569-YJDUB7hWg9h/hm-eqa_regions_0": {
+    "fallback_labels": {
+      "1": "living room",
+      "5": "laundry room",
+      "7": "utility room"
+    },
+    "heights": [
+      0.121125415
+    ]
+  },
+  "train/00582-TYDavTf8oyy/hm-eqa_regions_1": {
+    "fallback_labels": {
+      "4": "laundry room",
+      "5": "hallway"
+    },
+    "heights": [
+      0.112033606
+    ]
+  },
+  "train/00582-TYDavTf8oyy/hm-eqa_regions_2": {
+    "fallback_labels": {
+      "17": "living room"
+    },
+    "heights": [
+      3.1120338
+    ]
+  },
+  "train/00591-JptJPosx1Z6/hm-eqa_regions_0": {
+    "fallback_labels": {
+      "13": "bedroom",
+      "17": "hallway",
+      "23": "closet"
+    },
+    "heights": [
+      0.16929111
+    ]
+  },
+  "train/00592-CthA7sQNTPK/hm-eqa_regions_2": {
+    "fallback_labels": {
+      "3": "closet",
+      "4": "kitchen",
+      "5": "hallway"
+    },
+    "heights": [
+      3.2263672
+    ]
+  },
+  "train/00606-W16Bm4ysK8v/hm-eqa_regions_0": {
+    "fallback_labels": {},
+    "heights": [
+      -0.3355764
+    ]
+  },
+  "train/00606-W16Bm4ysK8v/hm-eqa_regions_2": {
+    "fallback_labels": {
+      "10": "living room"
+    },
+    "heights": [
+      2.8644238
+    ]
+  },
+  "train/00669-DNWbUAJYsPy/hm-eqa_regions_0": {
+    "fallback_labels": {},
+    "heights": [
+      0.0726327
+    ]
+  },
+  "train/00688-SgkmkWjjmDJ/hm-eqa_regions_0": {
+    "fallback_labels": {
+      "1": "living room",
+      "5": "unknown"
+    },
+    "heights": [
+      -2.5566664
+    ]
+  },
+  "train/00706-YHmAkqgwe2p/hm-eqa_regions_0": {
+    "fallback_labels": {
+      "3": "living room"
+    },
+    "heights": [
+      0.079488635
+    ]
+  },
+  "train/00712-HZ2iMMBsBQ9/hm-eqa_regions_0": {
+    "fallback_labels": {
+      "11": "closet",
+      "13": "living room",
+      "3": "closet",
+      "4": "bathroom",
+      "5": "living room",
+      "8": "closet"
+    },
+    "heights": [
+      0.19644482
+    ]
+  },
+  "train/00720-8B43pG641ff/hm-eqa_regions_0": {
+    "fallback_labels": {
+      "7": "hallway"
+    },
+    "heights": [
+      0.05302763
+    ]
+  },
+  "train/00745-yX5efd48dLf/hm-eqa_regions_0": {
+    "fallback_labels": {
+      "1": "bedroom",
+      "11": "living room",
+      "3": "living room",
+      "7": "hallway",
+      "9": "living room"
+    },
+    "heights": [
+      0.16936544
+    ]
+  },
+  "train/00757-LVgQNuK8vtv/hm-eqa_regions_0": {
+    "fallback_labels": {
+      "2": "closet",
+      "3": "living room"
+    },
+    "heights": [
+      -0.00634408
+    ]
+  },
+  "train/00757-LVgQNuK8vtv/hm-eqa_regions_2": {
+    "fallback_labels": {
+      "11": "unknown room",
+      "16": "bedroom"
+    },
+    "heights": [
+      2.793656
+    ]
+  },
+  "val/00802-wcojb4TFT35/regions": {
+    "fallback_labels": {
+      "0": "storage room",
+      "8": "garage"
+    },
+    "heights": [
+      -0.31171879172325134,
+      -0.29945456981658936,
+      -0.29886627197265625,
+      -0.2980020046234131,
+      -0.2976280748844147,
+      -0.29423829913139343,
+      -0.2908485233783722,
+      -0.29074591398239136,
+      -0.28724855184555054,
+      -0.2691859006881714,
+      -0.25112324953079224,
+      -0.2312968373298645,
+      -0.21147041022777557,
+      -0.2050797939300537
+    ]
+  },
+  "val/00808-y9hTuugGdiq/regions": {
+    "fallback_labels": {
+      "12": "hallway"
+    },
+    "heights": [
+      0.06139111518859863
+    ]
+  },
+  "val/00813-svBbv1Pavdk/regions": {
+    "fallback_labels": {
+      "3": "hallway",
+      "6": "utility room"
+    },
+    "heights": [
+      0.07754674553871155
+    ]
+  },
+  "val/00824-Dd4bFSTQ8gi/regions": {
+    "fallback_labels": {
+      "4": "hallway"
+    },
+    "heights": [
+      0.06882420182228088
+    ]
+  },
+  "val/00827-BAbdmeyTvMZ/regions": {
+    "fallback_labels": {},
+    "heights": [
+      0.19520817697048187,
+      0.19520819187164307
+    ]
+  },
+  "val/00835-q3zU7Yy5E5s/regions": {
+    "fallback_labels": {},
+    "heights": [
+      0.03521956503391266
+    ]
+  },
+  "val/00848-ziup5kvtCCR/regions": {
+    "fallback_labels": {
+      "1": "unknown",
+      "3": "living room",
+      "7": "entrance"
+    },
+    "heights": [
+      0.021223172545433044,
+      0.03885261341929436,
+      0.04798651486635208,
+      0.08085718750953674,
+      0.11159415543079376,
+      0.20227989554405212,
+      0.20517219603061676,
+      0.24018576741218567
+    ]
+  },
+  "val/00853-5cdEh9F2hJL/regions": {
+    "fallback_labels": {
+      "6": "living room"
+    },
+    "heights": [
+      0.018402770161628723,
+      0.057818785309791565,
+      0.07513581216335297,
+      0.09468228369951248,
+      0.131545752286911,
+      0.15299546718597412,
+      0.16058069467544556,
+      0.17087994515895844,
+      0.1780560314655304,
+      0.20034344494342804,
+      0.21840277314186096,
+      0.29464560747146606
+    ]
+  },
+  "val/00871-VBzV5z6i1WS/regions": {
+    "fallback_labels": {
+      "1": "undefined",
+      "10": "bathroom",
+      "13": "storage room",
+      "15": "storage room",
+      "3": "closet",
+      "5": "hallway"
+    },
+    "heights": [
+      0.046541884541511536,
+      0.06164921820163727,
+      0.0754334032535553,
+      0.08320221304893494,
+      0.1125812977552414,
+      0.12583446502685547,
+      0.15195702016353607
+    ]
+  },
+  "val/00876-mv2HUxq3B53/regions": {
+    "fallback_labels": {
+      "1": "living room",
+      "10": "bathroom",
+      "12": "bathroom",
+      "15": "closet",
+      "3": "hallway",
+      "6": "hallway"
+    },
+    "heights": [
+      0.05035419762134552
+    ]
+  },
+  "val/00880-Nfvxx8J5NCo/regions": {
+    "fallback_labels": {
+      "3": "living room",
+      "5": "living room",
+      "7": "living room",
+      "8": "hallway"
+    },
+    "heights": [
+      0.18085697293281555
+    ]
+  }
+}

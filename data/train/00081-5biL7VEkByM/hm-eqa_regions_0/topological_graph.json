@@ -1,0 +1,139 @@
+{
+  "nodes": [
+    "living room 0",
+    "storage room 0",
+    "living room 1",
+    "office 0",
+    "bedroom 0",
+    "bathroom 0",
+    "bathroom 1",
+    "hall/stairwell 0",
+    "bedroom 1",
+    "tie: bedroom & living room & hall/stairwell 0",
+    "kitchen 0",
+    "bathroom 2",
+    "living room 2"
+  ],
+  "edges": [
+    [
+      "living room 0",
+      "living room 1"
+    ],
+    [
+      "living room 0",
+      "bathroom 0"
+    ],
+    [
+      "living room 0",
+      "hall/stairwell 0"
+    ],
+    [
+      "living room 0",
+      "bedroom 1"
+    ],
+    [
+      "living room 0",
+      "tie: bedroom & living room & hall/stairwell 0"
+    ],
+    [
+      "living room 0",
+      "kitchen 0"
+    ],
+    [
+      "living room 0",
+      "bathroom 2"
+    ],
+    [
+      "living room 0",
+      "living room 2"
+    ],
+    [
+      "storage room 0",
+      "hall/stairwell 0"
+    ],
+    [
+      "storage room 0",
+      "tie: bedroom & living room & hall/stairwell 0"
+    ],
+    [
+      "storage room 0",
+      "living room 2"
+    ],
+    [
+      "living room 1",
+      "bedroom 1"
+    ],
+    [
+      "living room 1",
+      "living room 2"
+    ],
+    [
+      "office 0",
+      "bathroom 1"
+    ],
+    [
+      "office 0",
+      "bedroom 1"
+    ],
+    [
+      "office 0",
+      "living room 2"
+    ],
+    [
+      "bedroom 0",
+      "bathroom 0"
+    ],
+    [
+      "bedroom 0",
+      "bathroom 1"
+    ],
+    [
+      "bedroom 0",
+      "bedroom 1"
+    ],
+    [
+      "bedroom 0",
+      "living room 2"
+    ],
+    [
+      "bathroom 0",
+      "bedroom 1"
+    ],
+    [
+      "bathroom 1",
+      "bedroom 1"
+    ],
+    [
+      "bathroom 1",
+      "living room 2"
+    ],
+    [
+      "hall/stairwell 0",
+      "tie: bedroom & living room & hall/stairwell 0"
+    ],
+    [
+      "hall/stairwell 0",
+      "living room 2"
+    ],
+    [
+      "bedroom 1",
+      "tie: bedroom & living room & hall/stairwell 0"
+    ],
+    [
+      "bedroom 1",
+      "living room 2"
+    ],
+    [
+      "tie: bedroom & living room & hall/stairwell 0",
+      "kitchen 0"
+    ],
+    [
+      "tie: bedroom & living room & hall/stairwell 0",
+      "bathroom 2"
+    ],
+    [
+      "tie: bedroom & living room & hall/stairwell 0",
+      "living room 2"
+    ]
+  ]
+}

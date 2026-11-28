@@ -1,0 +1,18 @@
+{
+  "nodes": [
+    "storage room 0",
+    "hall/stairwell 0",
+    "garage 0",
+    "garage 1"
+  ],
+  "edges": [
+    [
+      "storage room 0",
+      "hall/stairwell 0"
+    ],
+    [
+      "garage 0",
+      "garage 1"
+    ]
+  ]
+}

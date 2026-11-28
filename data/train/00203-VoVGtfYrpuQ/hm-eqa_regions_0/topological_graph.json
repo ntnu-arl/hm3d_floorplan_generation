@@ -1,0 +1,41 @@
+{
+  "nodes": [
+    "hall/stairwell 0",
+    "bathroom 0",
+    "living room 0",
+    "entryway 0",
+    "bathroom 1",
+    "kitchen 0",
+    "kitchen 1"
+  ],
+  "edges": [
+    [
+      "hall/stairwell 0",
+      "living room 0"
+    ],
+    [
+      "hall/stairwell 0",
+      "entryway 0"
+    ],
+    [
+      "bathroom 0",
+      "entryway 0"
+    ],
+    [
+      "living room 0",
+      "entryway 0"
+    ],
+    [
+      "entryway 0",
+      "kitchen 0"
+    ],
+    [
+      "bathroom 1",
+      "kitchen 0"
+    ],
+    [
+      "kitchen 0",
+      "kitchen 1"
+    ]
+  ]
+}

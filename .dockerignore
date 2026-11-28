@@ -1,0 +1,8 @@
+*
+!Dockerfile
+!requirements.txt
+!*.py
+!data/
+!data/**
+!LICENSE
+!README.md

@@ -1,0 +1,96 @@
+{
+  "nodes": [
+    "bedroom 0",
+    "bedroom 1",
+    "closet 0",
+    "bathroom 0",
+    "living room 0",
+    "kitchen 0",
+    "bathroom 1",
+    "closet 1",
+    "bathroom 2",
+    "living room 1",
+    "living room 2",
+    "bedroom 2",
+    "closet 2",
+    "bedroom 3"
+  ],
+  "edges": [
+    [
+      "bedroom 0",
+      "bathroom 1"
+    ],
+    [
+      "bedroom 0",
+      "closet 1"
+    ],
+    [
+      "bedroom 0",
+      "living room 1"
+    ],
+    [
+      "bedroom 1",
+      "closet 0"
+    ],
+    [
+      "bedroom 1",
+      "living room 0"
+    ],
+    [
+      "bathroom 0",
+      "living room 0"
+    ],
+    [
+      "bathroom 0",
+      "kitchen 0"
+    ],
+    [
+      "living room 0",
+      "kitchen 0"
+    ],
+    [
+      "living room 0",
+      "bedroom 2"
+    ],
+    [
+      "living room 0",
+      "closet 2"
+    ],
+    [
+      "living room 0",
+      "bedroom 3"
+    ],
+    [
+      "kitchen 0",
+      "living room 1"
+    ],
+    [
+      "kitchen 0",
+      "living room 2"
+    ],
+    [
+      "kitchen 0",
+      "closet 2"
+    ],
+    [
+      "bathroom 1",
+      "living room 1"
+    ],
+    [
+      "closet 1",
+      "living room 1"
+    ],
+    [
+      "bathroom 2",
+      "living room 1"
+    ],
+    [
+      "living room 2",
+      "bedroom 2"
+    ],
+    [
+      "bedroom 2",
+      "closet 2"
+    ]
+  ]
+}

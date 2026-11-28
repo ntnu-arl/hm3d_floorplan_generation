@@ -1,0 +1,139 @@
+{
+  "nodes": [
+    "bedroom 0",
+    "rec room 0",
+    "bathroom 0",
+    "bathroom 1",
+    "bedroom 1",
+    "bathroom 2",
+    "bathroom 3",
+    "bathroom 4",
+    "storage room 0",
+    "bedroom 2",
+    "bedroom 3",
+    "laundry room 0",
+    "rec room 1",
+    "garage 0",
+    "bathroom 5",
+    "general room 0",
+    "rec room 2",
+    "living room 0",
+    "office 0",
+    "kitchen 0",
+    "utility room 0"
+  ],
+  "edges": [
+    [
+      "bedroom 0",
+      "rec room 1"
+    ],
+    [
+      "bedroom 0",
+      "general room 0"
+    ],
+    [
+      "rec room 0",
+      "bathroom 5"
+    ],
+    [
+      "bathroom 0",
+      "bathroom 1"
+    ],
+    [
+      "bathroom 0",
+      "utility room 0"
+    ],
+    [
+      "bedroom 1",
+      "bathroom 2"
+    ],
+    [
+      "bedroom 1",
+      "bathroom 3"
+    ],
+    [
+      "bedroom 1",
+      "bedroom 2"
+    ],
+    [
+      "bedroom 1",
+      "utility room 0"
+    ],
+    [
+      "bathroom 2",
+      "bathroom 3"
+    ],
+    [
+      "bathroom 2",
+      "bathroom 4"
+    ],
+    [
+      "bathroom 2",
+      "storage room 0"
+    ],
+    [
+      "bathroom 4",
+      "storage room 0"
+    ],
+    [
+      "storage room 0",
+      "bedroom 2"
+    ],
+    [
+      "bedroom 2",
+      "bedroom 3"
+    ],
+    [
+      "bedroom 2",
+      "utility room 0"
+    ],
+    [
+      "bedroom 3",
+      "utility room 0"
+    ],
+    [
+      "laundry room 0",
+      "garage 0"
+    ],
+    [
+      "laundry room 0",
+      "utility room 0"
+    ],
+    [
+      "rec room 1",
+      "general room 0"
+    ],
+    [
+      "bathroom 5",
+      "general room 0"
+    ],
+    [
+      "bathroom 5",
+      "rec room 2"
+    ],
+    [
+      "general room 0",
+      "rec room 2"
+    ],
+    [
+      "rec room 2",
+      "living room 0"
+    ],
+    [
+      "living room 0",
+      "office 0"
+    ],
+    [
+      "living room 0",
+      "kitchen 0"
+    ],
+    [
+      "office 0",
+      "utility room 0"
+    ],
+    [
+      "kitchen 0",
+      "utility room 0"
+    ]
+  ]
+}
